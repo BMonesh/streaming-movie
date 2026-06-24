@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: theme("colors.surface.DEFAULT");
+  color: theme("colors.hi");
+}
+
+body {
+  /* Subtle radial glow behind the page so flat-black never feels dead. */
+  background-image: radial-gradient(
+    1200px 600px at 50% -10%,
+    rgba(229, 9, 20, 0.08),
+    transparent 70%
+  );
+  background-attachment: fixed;
+}
+
+/* Hide horizontal scrollbar on the media rows but keep scrolling. */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
